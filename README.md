@@ -1,15 +1,24 @@
 # NightWatch
 
+**On-device night supervision for memory care. It notices when a resident leaves their room at night, and keeps
+escalating until a human responds.** Runs on one laptop with the internet unplugged.
+2nd place, Compute track, ExecuTorch Hackathon (October 2026).
+
+![Nurse-station dashboard during a Level 2 (urgent) alert: the front entrance is open at 02:08 and R-07 is at the exit](docs/img/dashboard-alert.png)
+
+<sub>Nurse station at 02:08 during the scripted *R-07 heads for the front door* scenario. Residents are synthetic.</sub>
+
+## Why it exists
+
 In February 2019, Mildred Hernandez, 100 and living with dementia, left her Sacramento memory-care community at
 night through a door that locked behind her, and froze to death on the grounds. In March 2026 a Sacramento County
 jury awarded her family **$110 million**
 ([Dudensing Law](https://dudensinglaw.com/results/hernandez-verdict/), the family's law firm; details beyond the
 verdict are the plaintiffs' account).
 
-**NightWatch is on-device night supervision for memory care: it notices when a resident leaves their room at
-night, and keeps escalating until a human responds.**
-ExecuTorch Hackathon 2026, Compute track (Copilot+ PC, Snapdragon X Elite).
-Judges: a 2-minute guided tour is in **[docs/JUDGES.md](docs/JUDGES.md)**.
+Built for a Copilot+ PC (Snapdragon X Elite). A 2-minute guided tour is in **[docs/JUDGES.md](docs/JUDGES.md)**.
+
+## What it does
 
 1. **Works offline, entirely on the device.** Both models run through ExecuTorch on the nurse-station laptop: no
    cloud, no subscription. Detection, escalation and the staff phones (over the local Wi-Fi) keep working with the
@@ -26,9 +35,6 @@ Judges: a 2-minute guided tour is in **[docs/JUDGES.md](docs/JUDGES.md)**.
 6. **Fits the care workflow.** Two taps after "Found safe" file a care record in the team's own taxonomy and
    severity scale; the morning shift report is one page; the staff phone speaks English and Spanish.
 
-![Nurse-station dashboard during a Level 2 (urgent) alert: the front entrance is open at 02:08 and R-07 is at the exit](docs/img/dashboard-alert.png)
-
-<sub>Nurse station at 02:08 during the scripted *R-07 heads for the front door* scenario. Residents are synthetic.</sub>
 
 ## Run it in 60 seconds
 

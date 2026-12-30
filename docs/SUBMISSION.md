@@ -137,7 +137,7 @@ the code, the demo or this submission.
 Python 3.10+. The models (`.pte`) are committed, so no training is needed.
 
 ```bash
-git clone https://github.com/lucasmasen/ExecuTorch && cd ExecuTorch
+git clone https://github.com/lucasmasen/nightwatch && cd nightwatch
 pip install -r requirements.txt     # Windows on ARM: powershell -ExecutionPolicy Bypass -File setup_windows.ps1
 ./demo.sh                           # Snapdragon laptop: powershell -ExecutionPolicy Bypass -File demo.ps1
 ```
@@ -168,7 +168,7 @@ gets a heads-up. Then run
 
 ## Links
 
-- Repo: https://github.com/lucasmasen/ExecuTorch
+- Repo: https://github.com/lucasmasen/nightwatch
 - Demo video: [link]
 - Slides: [link]
 
